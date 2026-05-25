@@ -8,8 +8,8 @@ This repository contains implementations of various Machine Learning and Deep Le
 
 - **Ml/**
 	- Contains classic machine learning algorithms and related notebooks:
-		- `AnamalyDetectionND.py`: Anomaly detection for N-dimensional data
-		- `AnomalyDetection1D.py`: Anomaly detection for 1D data
+		<!-- - `AnamalyDetectionND.py`: Anomaly detection for N-dimensional data
+		- `AnomalyDetection1D.py`: Anomaly detection for 1D data -->
 		- `Dtrees.ipynb`: Decision tree node implementation
 		- `K-Means.py`: K-Means clustering algorithm
 		- `KNN.py`: K-Nearest Neighbours algorithm
