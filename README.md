@@ -23,6 +23,20 @@ This repository contains implementations of various Machine Learning and Deep Le
 		 - `Gradient_Descent.ipynb`: Jupyter notebook demonstrating gradient descent optimization
 
 ## Terminology
-For a list of commonly used variable names and symbols across the repository, please refer to [Terms.md](Terms.md).
+
+| Variable       | Description                       |
+| -------------- | --------------------------------- |
+| `alpha`        | learning rate                     |
+| `lambda_param` | lambda parameter for regularation |
+| `epochs`       | no of training loops              |
+| `X` / `X_train`| Feature matrix / input data       |
+| `y` / `y_train`| Target labels / ground truth      |
+| `w`            | Weights coefficients              |
+| `b`            | Bias / intercept term             |
+| `n_samples`    | Total number of data points       |
+| `n_features`   | Number of features / dimensions   |
+| `k`            | Number of neighbors or clusters   |
+| `centroids`    | Cluster centers (e.g. K-Means)    |
+| `predictions`  | Model outputs or inferred values  |
 
 
