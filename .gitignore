@@ -1,3 +1,6 @@
 .venv
 Ml/AnamalyDetectionND.py
 Ml/AnomalyDetection1D.py
+.idea
+__pycache__
+.ipynb_checkpoints

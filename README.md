@@ -1,43 +1,29 @@
-
-
 # ML_algos_scratch
 
-This repository contains implementations of various Machine Learning and Deep Learning algorithms from scratch, including their mathematical formulas and visualisations.
-#### Created by [Karthik](https://github.com/karthik132007)
-## Folder Structure
+Machine learning and optimization algorithms implemented from scratch.
 
-- **Ml/**
-	- Contains classic machine learning algorithms and related notebooks:
-		<!-- - `AnamalyDetectionND.py`: Anomaly detection for N-dimensional data
-		- `AnomalyDetection1D.py`: Anomaly detection for 1D data -->
-		- `Dtrees.ipynb`: Decision tree node implementation
-		- `K-Means.py`: K-Means clustering algorithm
-		- `KNN.py`: K-Nearest Neighbours algorithm
-		- `linear_reg.ipynb`: Linear regression notebook
-		- `logreg_practice.ipynb`: Logistic regression practice notebook
-		- `Naive_Bayes.ipynb`: Simple Naive Bayes classifier implementation
-		- `SVM_linear.ipynb`: Linear Support Vector Machine implementation
-		- `SVM_poly_kernel.ipynb`: Support Vector Machine with Polynomial transformation
+Created by [Karthik](https://github.com/karthik132007).
 
-- **OPtimizers/**
-	- Contains optimization algorithm implementations:
-		 - `Gradient_Descent.ipynb`: Jupyter notebook demonstrating gradient descent optimization
+## What is where
 
-## Terminology
+| Path | What it contains |
+|---|---|
+| [Ml/](Ml/) | Machine learning algorithm implementations |
+| [OPtimizers/](OPtimizers/) | Optimization algorithm implementations |
+| [zero_to_hero/](zero_to_hero/) | Neural-network and backpropagation examples |
 
-| Variable       | Description                       |
-| -------------- | --------------------------------- |
-| `alpha`        | learning rate                     |
-| `lambda_param` | lambda parameter for regularization |
-| `epochs`       | no of training loops              |
-| `X` / `X_train`| Feature matrix / input data       |
-| `y` / `y_train`| Target labels / ground truth      |
-| `w`            | Weights coefficients              |
-| `b`            | Bias / intercept term             |
-| `n_samples`    | Total number of data points       |
-| `n_features`   | Number of features / dimensions   |
-| `k`            | Number of neighbors or clusters   |
-| `centroids`    | Cluster centers (e.g. K-Means)    |
-| `predictions`  | Model outputs or inferred values  |
+## Files
 
-
+| File | Purpose |
+|---|---|
+| [Ml/Dtrees.ipynb](Ml/Dtrees.ipynb) | Decision tree implementation |
+| [Ml/K-Means.py](Ml/K-Means.py) | K-Means clustering implementation |
+| [Ml/KNN.py](Ml/KNN.py) | K-Nearest Neighbours implementation |
+| [Ml/linear_reg.ipynb](Ml/linear_reg.ipynb) | Linear regression implementation |
+| [Ml/logreg_practice.ipynb](Ml/logreg_practice.ipynb) | Logistic regression implementation |
+| [Ml/Naive_Bayes.ipynb](Ml/Naive_Bayes.ipynb) | Naive Bayes text classifier |
+| [Ml/SVM_linear.ipynb](Ml/SVM_linear.ipynb) | Linear support vector machine |
+| [Ml/SVM_poly_kernel.ipynb](Ml/SVM_poly_kernel.ipynb) | Polynomial-kernel support vector machine |
+| [OPtimizers/Gradient_Descent.ipynb](OPtimizers/Gradient_Descent.ipynb) | Gradient descent implementation and visualization |
+| [zero_to_hero/backprop.ipynb](zero_to_hero/backprop.ipynb) | Backpropagation example |
+| [zero_to_hero/helpers.py](zero_to_hero/helpers.py) | Helper functions used by the backpropagation example |
