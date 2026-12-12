@@ -26,4 +26,5 @@ Created by [Karthik](https://github.com/karthik132007).
 | [Ml/SVM_poly_kernel.ipynb](Ml/SVM_poly_kernel.ipynb) | Polynomial-kernel support vector machine |
 | [OPtimizers/Gradient_Descent.ipynb](OPtimizers/Gradient_Descent.ipynb) | Gradient descent implementation and visualization |
 | [zero_to_hero/backprop.ipynb](zero_to_hero/backprop.ipynb) | Backpropagation example |
+| [zero_to_hero/backprop_with_neuron.ipynb](zero_to_hero/backprop_with_neuron.ipynb) | Backpropagation example with a neuron |
 | [zero_to_hero/helpers.py](zero_to_hero/helpers.py) | Helper functions used by the backpropagation example |
