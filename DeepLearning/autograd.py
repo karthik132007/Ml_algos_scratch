@@ -1,4 +1,5 @@
 import math
+import random
 class Value:
     def __init__(self, data, _childern=(), _op='', label=''):
         self.data = data
@@ -90,4 +91,54 @@ class Value:
         for node in reversed(topo):
             node._backward()
     
+class Neuron:
+    def __init__(self,nin):
+        #nin = number of inputs to the neuron
+        self.w = [Value(random.uniform(-1,1)) for _ in range(nin)]
+        self.b = Value(random.uniform(-1,1))
+        
+    def __call__(self, x):
+        # wx+b
+        act = sum((wi*xi for wi,xi in zip(self.w,x)),start=self.b)
+        out = act.tanh()
+        return out
+    
+    def parameters(self):
+        return self.w + [self.b]
+    
+    
+class Layer:
+    def __init__(self,nin,nout):
+        # It creates nout number of neurons, and each neuron receives nin inputs
+        self.neurons = [Neuron(nin) for _ in range(nout)]
+        
+    def __call__(self, x) :
+        outs = [n(x) for n in self.neurons]
+        return outs
+    
+    def parameters(self):
+        params = []
+        for neuron in self.neurons:
+            temp = neuron.parameters()
+            params.extend(temp)
+        return params
+    
+class MLP:
+    def __init__(self,nin,nout):
+        sizes = [nin] + nout # adding input layer to hidden layers
+        
+        self.layers =[]
+        for i in range(len(nout)):
+            self.layers.append(Layer(sizes[i],sizes[i+1])) # one layers input is other layers output
             
+    def __call__(self,x):
+        for layer in self.layers:
+            x = layer(x)
+        return x
+    
+    def parameters(self):
+        params = []
+        for layer in self.layers:
+            temp = layer.parameters()
+            params.extend(temp)
+        return params

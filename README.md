@@ -10,10 +10,10 @@ Created by [Karthik](https://github.com/karthik132007).
 |---|---|
 | [Ml/](Ml/) | Machine learning algorithm implementations |
 | [Optimizers/](Optimizers/) | Optimization algorithm implementations |
-| [Notes/](Notes/) | Reference images and visual notes |
+| [docs/](docs/) | Reference images and diagrams |
 | [DeepLearning/](DeepLearning/) | Neural-network and backpropagation examples |
 
-## Files
+## Machine Learning
 
 | File | Purpose |
 |---|---|
@@ -25,9 +25,19 @@ Created by [Karthik](https://github.com/karthik132007).
 | [Ml/Naive_Bayes.ipynb](Ml/Naive_Bayes.ipynb) | Naive Bayes text classifier |
 | [Ml/SVM_linear.ipynb](Ml/SVM_linear.ipynb) | Linear support vector machine |
 | [Ml/SVM_poly_kernel.ipynb](Ml/SVM_poly_kernel.ipynb) | Polynomial-kernel support vector machine |
-| [Optimizers/Gradient_Descent.ipynb](Optimizers/Gradient_Descent.ipynb) | Gradient descent implementation and visualization |
-| [DeepLearning/autograd.ipynb](DeepLearning/autograd.ipynb) | Mini automatic-differentiation engine notebook |
+
+## Deep Learning
+
+| File | Purpose |
+|---|---|
+| [DeepLearning/building_autograd.ipynb](DeepLearning/building_autograd.ipynb) | Build a mini automatic-differentiation engine and neural network |
 | [DeepLearning/autograd.py](DeepLearning/autograd.py) | Mini automatic-differentiation engine implementation |
-| [DeepLearning/backprop.ipynb](DeepLearning/backprop.ipynb) | Backpropagation example |
+| [DeepLearning/backprop.ipynb](DeepLearning/backprop.ipynb) | Backpropagation example from scratch |
 | [DeepLearning/backprop_with_neuron.ipynb](DeepLearning/backprop_with_neuron.ipynb) | Backpropagation example with a neuron |
 | [DeepLearning/helpers.py](DeepLearning/helpers.py) | Helper functions used by the backpropagation example |
+
+## Optimization
+
+| File | Purpose |
+|---|---|
+| [Optimizers/Gradient_Descent.ipynb](Optimizers/Gradient_Descent.ipynb) | Gradient descent implementation and visualization |
