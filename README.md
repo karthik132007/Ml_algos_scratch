@@ -9,8 +9,9 @@ Created by [Karthik](https://github.com/karthik132007).
 | Path | What it contains |
 |---|---|
 | [Ml/](Ml/) | Machine learning algorithm implementations |
-| [OPtimizers/](OPtimizers/) | Optimization algorithm implementations |
-| [zero_to_hero/](zero_to_hero/) | Neural-network and backpropagation examples |
+| [Optimizers/](Optimizers/) | Optimization algorithm implementations |
+| [Notes/](Notes/) | Reference images and visual notes |
+| [DeepLearning/](DeepLearning/) | Neural-network and backpropagation examples |
 
 ## Files
 
@@ -24,7 +25,9 @@ Created by [Karthik](https://github.com/karthik132007).
 | [Ml/Naive_Bayes.ipynb](Ml/Naive_Bayes.ipynb) | Naive Bayes text classifier |
 | [Ml/SVM_linear.ipynb](Ml/SVM_linear.ipynb) | Linear support vector machine |
 | [Ml/SVM_poly_kernel.ipynb](Ml/SVM_poly_kernel.ipynb) | Polynomial-kernel support vector machine |
-| [OPtimizers/Gradient_Descent.ipynb](OPtimizers/Gradient_Descent.ipynb) | Gradient descent implementation and visualization |
-| [zero_to_hero/backprop.ipynb](zero_to_hero/backprop.ipynb) | Backpropagation example |
-| [zero_to_hero/backprop_with_neuron.ipynb](zero_to_hero/backprop_with_neuron.ipynb) | Backpropagation example with a neuron |
-| [zero_to_hero/helpers.py](zero_to_hero/helpers.py) | Helper functions used by the backpropagation example |
+| [Optimizers/Gradient_Descent.ipynb](Optimizers/Gradient_Descent.ipynb) | Gradient descent implementation and visualization |
+| [DeepLearning/autograd.ipynb](DeepLearning/autograd.ipynb) | Mini automatic-differentiation engine notebook |
+| [DeepLearning/autograd.py](DeepLearning/autograd.py) | Mini automatic-differentiation engine implementation |
+| [DeepLearning/backprop.ipynb](DeepLearning/backprop.ipynb) | Backpropagation example |
+| [DeepLearning/backprop_with_neuron.ipynb](DeepLearning/backprop_with_neuron.ipynb) | Backpropagation example with a neuron |
+| [DeepLearning/helpers.py](DeepLearning/helpers.py) | Helper functions used by the backpropagation example |
