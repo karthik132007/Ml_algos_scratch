@@ -1,23 +1,26 @@
 # ML_algos_scratch
 
-Machine learning and optimization algorithms implemented from scratch.
+Machine learning, deep learning, NLP, and optimization algorithms implemented from scratch.
 
 Created by [Karthik](https://github.com/karthik132007).
 
-## What is where
+## Repository layout
 
 | Path | What it contains |
 |---|---|
 | [Ml/](Ml/) | Machine learning algorithm implementations |
 | [Optimizers/](Optimizers/) | Optimization algorithm implementations |
-| [docs/](docs/) | Reference images and diagrams |
 | [DeepLearning/](DeepLearning/) | Neural-network and backpropagation examples |
+| [NLP/](NLP/) | Natural language processing examples |
+| [datasets/](datasets/) | Local datasets used by the examples |
+| [docs/](docs/) | Reference images and diagrams |
+
 
 ## Machine Learning
 
 | File | Purpose |
 |---|---|
-| [Ml/Dtrees.ipynb](Ml/Dtrees.ipynb) | Decision tree implementation |
+| [Ml/Dtrees.ipynb](Ml/Dtrees.ipynb) | Decision tree implementation using entropy and information gain |
 | [Ml/K-Means.py](Ml/K-Means.py) | K-Means clustering implementation |
 | [Ml/KNN.py](Ml/KNN.py) | K-Nearest Neighbours implementation |
 | [Ml/linear_reg.ipynb](Ml/linear_reg.ipynb) | Linear regression implementation |
@@ -35,6 +38,13 @@ Created by [Karthik](https://github.com/karthik132007).
 | [DeepLearning/backprop.ipynb](DeepLearning/backprop.ipynb) | Backpropagation example from scratch |
 | [DeepLearning/backprop_with_neuron.ipynb](DeepLearning/backprop_with_neuron.ipynb) | Backpropagation example with a neuron |
 | [DeepLearning/helpers.py](DeepLearning/helpers.py) | Helper functions used by the backpropagation example |
+
+## Natural Language Processing
+
+| File | Purpose |
+|---|---|
+| [NLP/bigram.ipynb](NLP/bigram.ipynb) | Character-level bigram language model with likelihood and negative log-likelihood |
+| [datasets/names.txt](datasets/names.txt) | Name dataset used by the NLP example |
 
 ## Optimization
 
