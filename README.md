@@ -34,7 +34,7 @@ Created by [Karthik](https://github.com/karthik132007).
 | File | Purpose |
 |---|---|
 | [DeepLearning/building_autograd.ipynb](DeepLearning/building_autograd.ipynb) | Build a mini automatic-differentiation engine and neural network |
-| [DeepLearning/autograd.py](DeepLearning/autograd.py) | Mini automatic-differentiation engine implementation |
+| [DeepLearning/autograd.py](DeepLearning/autograd.py) | Mini automatic-differentiation engine implementation (MLP from scratch)|
 | [DeepLearning/backprop.ipynb](DeepLearning/backprop.ipynb) | Backpropagation example from scratch |
 | [DeepLearning/backprop_with_neuron.ipynb](DeepLearning/backprop_with_neuron.ipynb) | Backpropagation example with a neuron |
 | [DeepLearning/helpers.py](DeepLearning/helpers.py) | Helper functions used by the backpropagation example |
@@ -44,7 +44,7 @@ Created by [Karthik](https://github.com/karthik132007).
 | File | Purpose |
 |---|---|
 | [NLP/bigram.ipynb](NLP/bigram.ipynb) | Character-level bigram language model with likelihood and negative log-likelihood |
-| [datasets/names.txt](datasets/names.txt) | Name dataset used by the NLP example |
+| [NLP/bigram_nn.ipynb](NLP/bigram_nn.ipynb) | Neural-network-based character-level bigram language model |
 
 ## Optimization
 
