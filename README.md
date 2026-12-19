@@ -45,6 +45,7 @@ Created by [Karthik](https://github.com/karthik132007).
 |---|---|
 | [NLP/bigram.ipynb](NLP/bigram.ipynb) | Character-level bigram language model with likelihood and negative log-likelihood |
 | [NLP/bigram_nn.ipynb](NLP/bigram_nn.ipynb) | Neural-network-based character-level bigram language model |
+| [NLP/bengio_mlp.ipynb](NLP/bengio_mlp.ipynb) | Character-level neural probabilistic language model with learned embeddings and an MLP (Bengio et al., 2003) |
 
 ## Optimization
 
