@@ -18,7 +18,7 @@ Created by [Karthik](https://github.com/karthik132007).
 
 ## Machine Learning
 
-| File | Purpose |
+| File | Description |
 |---|---|
 | [Ml/Dtrees.ipynb](Ml/Dtrees.ipynb) | Decision tree implementation using entropy and information gain |
 | [Ml/K-Means.py](Ml/K-Means.py) | K-Means clustering implementation |
@@ -31,7 +31,7 @@ Created by [Karthik](https://github.com/karthik132007).
 
 ## Deep Learning
 
-| File | Purpose |
+| File | Description |
 |---|---|
 | [DeepLearning/building_autograd.ipynb](DeepLearning/building_autograd.ipynb) | Build a mini automatic-differentiation engine and neural network |
 | [DeepLearning/autograd.py](DeepLearning/autograd.py) | Mini automatic-differentiation engine implementation (MLP from scratch)|
@@ -41,15 +41,16 @@ Created by [Karthik](https://github.com/karthik132007).
 
 ## Natural Language Processing
 
-| File | Purpose |
+| File | Description |
 |---|---|
 | [NLP/bigram.ipynb](NLP/bigram.ipynb) | Character-level bigram language model with likelihood and negative log-likelihood |
 | [NLP/bigram_nn.ipynb](NLP/bigram_nn.ipynb) | Neural-network-based character-level bigram language model |
 | [NLP/bengio_mlp.ipynb](NLP/bengio_mlp.ipynb) | Character-level neural probabilistic language model with learned embeddings and an MLP (Bengio et al., 2003) |
 | [NLP/mlp_batchnorm.ipynb](NLP/mlp_batchnorm.ipynb) | Character-level MLP language model with batch normalization on hidden pre-activations (Ioffe & Szegedy, 2015) |
+| [NLP/mlp_batchnorm_cleaned_observations.ipynb](NLP/mlp_batchnorm_cleaned_observations.ipynb) | Batch-normalized character-level MLP language model with activation/gradient diagnostics and a batch-norm ablation (with vs. without batch norm, bias on vs. off) |
 
 ## Optimization
 
-| File | Purpose |
+| File | Description |
 |---|---|
 | [Optimizers/Gradient_Descent.ipynb](Optimizers/Gradient_Descent.ipynb) | Gradient descent implementation and visualization |
