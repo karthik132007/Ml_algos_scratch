@@ -21,9 +21,11 @@ Created by [Karthik](https://github.com/karthik132007).
 
 | File | Description |
 |---|---|
-| [Notes/back_prop.md](Notes/back_prop.md) | Backpropagation walkthrough with forward values, gradients, and local derivative rules |
+| [Notes/DeepLearning/back_prop.md](Notes/DeepLearning/back_prop.md) | Backpropagation walkthrough with forward values, gradients, and local derivative rules |
 | [Notes/DeepLearning/Kaiming_Intlization.md](Notes/DeepLearning/Kaiming_Intlization.md) | Kaiming initialization notes and formulas (He et al., 2015) |
 | [Notes/DeepLearning/Batch_Normalization.md](Notes/DeepLearning/Batch_Normalization.md) | Batch normalization notes and formulas (Ioffe & Szegedy, 2015) |
+| [Notes/NLP/Bigram.md](Notes/NLP/Bigram.md) | Bigram language models: count-based probabilities and embedding-based neural bigrams (Bengio et al., 2003) |
+| [Notes/NLP/Word_Embeddings.md](Notes/NLP/Word_Embeddings.md) | Word embeddings: lookup matrix, similarity, geometry, and why embeddings help |
 
 
 ## Machine Learning
