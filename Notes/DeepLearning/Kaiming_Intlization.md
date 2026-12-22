@@ -42,7 +42,7 @@ For a layer with `fan_in` inputs and a non-linearity `f`, the weights are drawn
 from a normal distribution with:
 
 $$
-\text{std} = \frac{\text{gain}}{\sqrt{\text{fan\_in}}}
+\text{std} = \frac{\text{gain}}{\sqrt{\text{fan-in}}}
 $$
 
 i.e.
@@ -50,7 +50,7 @@ i.e.
 $$
 W \sim \mathcal{N}\!\left(0,\ \text{std}^2\right),
 \qquad
-\text{std} = \frac{\text{gain}}{\sqrt{\text{fan\_in}}}
+\text{std} = \frac{\text{gain}}{\sqrt{\text{fan-in}}}
 $$
 
 where `fan_in` is the number of inputs to the layer:
@@ -62,7 +62,7 @@ where `fan_in` is the number of inputs to the layer:
 Variance form:
 
 $$
-\text{Var}(W) = \frac{\text{gain}^2}{\text{fan\_in}}
+\text{Var}(W) = \frac{\text{gain}^2}{\text{fan-in}}
 $$
 
 For `a = negative_slope` and ReLU-like activations:
@@ -92,7 +92,7 @@ W = torch.randn((n1, n2)) * std
 | Sigmoid           | $1$                                             |
 | Tanh              | $\frac{5}{3}$                                   |
 | ReLU              | $\sqrt{2}$                                      |
-| Leaky ReLU        | $\sqrt{\frac{2}{1 + \text{negative\_slope}^2}}$ |
+| Leaky ReLU        | $\sqrt{\frac{2}{1 + \text{negative slope}^2}}$ |
 | SELU              | $\frac{3}{4}$                                   |
 
 ## Example: a `Tanh` activation
@@ -106,6 +106,6 @@ W1 = torch.randn((n1, n2)) * ((5 / 3) / (n1) ** 0.5)
 which is exactly:
 
 $$
-\text{std} = \frac{\text{gain}}{\sqrt{\text{fan\_in}}}
+\text{std} = \frac{\text{gain}}{\sqrt{\text{fan-in}}}
 = \frac{5/3}{\sqrt{n_1}}
 $$
