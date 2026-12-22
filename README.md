@@ -14,6 +14,16 @@ Created by [Karthik](https://github.com/karthik132007).
 | [NLP/](NLP/) | Natural language processing examples |
 | [datasets/](datasets/) | Local datasets used by the examples |
 | [docs/](docs/) | Reference images and diagrams |
+| [Notes/](Notes/) | Study notes, derivations, and formulas |
+
+
+## Notes
+
+| File | Description |
+|---|---|
+| [Notes/back_prop.md](Notes/back_prop.md) | Backpropagation walkthrough with forward values, gradients, and local derivative rules |
+| [Notes/DeepLearning/Kaiming_Intlization.md](Notes/DeepLearning/Kaiming_Intlization.md) | Kaiming initialization notes and formulas (He et al., 2015) |
+| [Notes/DeepLearning/Batch_Normalization.md](Notes/DeepLearning/Batch_Normalization.md) | Batch normalization notes and formulas (Ioffe & Szegedy, 2015) |
 
 
 ## Machine Learning
@@ -54,3 +64,4 @@ Created by [Karthik](https://github.com/karthik132007).
 | File | Description |
 |---|---|
 | [Optimizers/Gradient_Descent.ipynb](Optimizers/Gradient_Descent.ipynb) | Gradient descent implementation and visualization |
+
