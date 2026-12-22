@@ -32,6 +32,27 @@ $$
 When $\tanh(x) = \pm 1$, this derivative is $1 - 1 = 0$. So gradients remain `0`
 and those neurons stop activating.
 
+This is much worse for `ReLU`. Its derivative is:
+
+$$
+\frac{d}{dx}\text{ReLU}(x) =
+\begin{cases}
+1 & x > 0 \\
+0 & x \le 0
+\end{cases}
+$$
+
+So any pre-activation that drifts below zero receives exactly `0` gradient and
+the neuron "dies" — it never updates again and stays inactive forever (the
+dead-ReLU problem). Unlike `Tanh`, `ReLU` is also unbounded on the positive
+side, so if weights drift the activations can grow layer after layer
+(exploding activations), shifting even more pre-activations and destabilizing
+training.
+
+Batch normalization keeps the pre-activations centered around `0` with roughly
+unit variance, so about half of them stay positive and active, and the scale
+stays stable across layers.
+
 ## The fix: force a Gaussian distribution
 
 To counter this, ask a simple question: if we want the distribution to be
